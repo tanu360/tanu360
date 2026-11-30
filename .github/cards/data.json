@@ -1,10 +1,10 @@
 {
  "login": "tanu360",
- "generatedAt": "2026-11-29T04:38:38.840Z",
+ "generatedAt": "2026-11-30T05:09:11.946Z",
  "createdAt": "2017-10-23T22:54:19Z",
  "stats": {
-  "stars": 218,
-  "commits": 4000,
+  "stars": 219,
+  "commits": 4014,
   "prs": 15,
   "issues": 21,
   "reviews": 1,
@@ -12,76 +12,72 @@
   "followers": 96,
   "publicRepos": 19,
   "grade": "B+",
-  "percentile": 37.859552801895134
+  "percentile": 37.8364245118412
  },
  "repoLanguages": [
   {
    "name": "TypeScript",
-   "share": 0.5509611835591232
+   "share": 0.553669261220629
   },
   {
    "name": "JavaScript",
-   "share": 0.2027994343125046
+   "share": 0.20160082395602485
   },
   {
    "name": "Go",
-   "share": 0.14291566260730182
+   "share": 0.14185516529989908
   },
   {
    "name": "Python",
-   "share": 0.0389699024782072
+   "share": 0.039012414276482166
   },
   {
    "name": "CSS",
-   "share": 0.03597657464361508
+   "share": 0.035798937264532774
   },
   {
    "name": "HTML",
-   "share": 0.014563613787105273
+   "share": 0.014455545343622509
   },
   {
    "name": "MDX",
-   "share": 0.0060221638804580846
+   "share": 0.005977476765949772
   },
   {
    "name": "Shell",
-   "share": 0.0033990127423444406
+   "share": 0.003373790567284534
   },
   {
    "name": "Swift",
-   "share": 0.002599826412286991
+   "share": 0.0025805345526010394
   },
   {
    "name": "PLpgSQL",
-   "share": 0.000692625756750783
+   "share": 0.0006874861678724786
   },
   {
    "name": "Smali",
-   "share": 0.0004647334817634068
+   "share": 0.0004612849541697292
   },
   {
    "name": "Dockerfile",
-   "share": 0.000206867676206803
+   "share": 0.0002053326267265456
   },
   {
    "name": "Java",
-   "share": 0.0001750612318977306
+   "share": 0.00017376220027536546
   },
   {
    "name": "Rust",
-   "share": 0.0001226974021143199
-  },
-  {
-   "name": "PHP",
-   "share": 0.00010404480935001644
+   "share": 0.00012178693322523048
   },
   {
    "name": "SCSS",
-   "share": 0.00002587642926839787
+   "share": 0.00002568441473994316
   },
   {
    "name": "Procfile",
-   "share": 7.187897018999409e-7
+   "share": 7.134559649984211e-7
   }
  ],
  "repos": [
@@ -91,7 +87,7 @@
   },
   {
    "name": "kiro-reverse-api",
-   "stars": 44
+   "stars": 45
   },
   {
    "name": "apple-intelligence-api",
@@ -139,11 +135,11 @@
   }
  ],
  "contributions": {
-  "allTime": 32602,
-  "lastYear": 4044,
+  "allTime": 32624,
+  "lastYear": 4066,
   "since": "2017-10-24",
   "current": {
-   "days": 6,
+   "days": 7,
    "start": "2026-11-23"
   },
   "longest": {
@@ -1729,7 +1725,7 @@
    },
    {
     "date": "2026-10-11",
-    "count": 26,
+    "count": 27,
     "level": "FIRST_QUARTILE"
    },
    {
@@ -1744,7 +1740,7 @@
    },
    {
     "date": "2026-10-14",
-    "count": 129,
+    "count": 135,
     "level": "THIRD_QUARTILE"
    },
    {
@@ -1974,58 +1970,63 @@
    },
    {
     "date": "2026-11-29",
+    "count": 15,
+    "level": "FIRST_QUARTILE"
+   },
+   {
+    "date": "2026-11-30",
     "count": 0,
     "level": "NONE"
    }
   ]
  },
  "coding": {
-  "seconds": 6879767,
+  "seconds": 6819456,
   "source": "Wakapi"
  },
  "wakapi": {
-  "totalSeconds": 6879767,
-  "since": "2025-11-22T21:05:37+04:00",
+  "totalSeconds": 6819456,
+  "since": "2025-11-29T10:44:29+04:00",
   "languages": [
    {
     "name": "Javascript",
-    "seconds": 1054166
+    "seconds": 1040695
    },
    {
     "name": "TSX",
-    "seconds": 815878
+    "seconds": 812976
    },
    {
     "name": "Python",
-    "seconds": 757979
+    "seconds": 741646
    },
    {
     "name": "Unknown",
-    "seconds": 718002
+    "seconds": 716535
    },
    {
     "name": "Typescript",
-    "seconds": 484355
+    "seconds": 482951
    },
    {
     "name": "Bash",
-    "seconds": 410479
+    "seconds": 408197
    },
    {
     "name": "CSS",
-    "seconds": 406519
+    "seconds": 405843
    },
    {
     "name": "Json",
-    "seconds": 308956
+    "seconds": 307667
    },
    {
     "name": "Markdown",
-    "seconds": 290362
+    "seconds": 288983
    },
    {
     "name": "Html",
-    "seconds": 250133
+    "seconds": 237174
    },
    {
     "name": "Go",
@@ -2040,16 +2041,16 @@
     "seconds": 211985
    },
    {
-    "name": "Text",
-    "seconds": 104275
-   },
-   {
     "name": "Ruby",
     "seconds": 103822
    },
    {
+    "name": "Text",
+    "seconds": 103284
+   },
+   {
     "name": "YAML",
-    "seconds": 99893
+    "seconds": 96787
    },
    {
     "name": "Rust",
@@ -2065,7 +2066,7 @@
    },
    {
     "name": "TOML",
-    "seconds": 63686
+    "seconds": 63476
    },
    {
     "name": "C",
@@ -2085,7 +2086,7 @@
    },
    {
     "name": "Git config",
-    "seconds": 8208
+    "seconds": 8112
    },
    {
     "name": "XML",
@@ -2094,10 +2095,6 @@
    {
     "name": "SQL",
     "seconds": 7347
-   },
-   {
-    "name": "INI",
-    "seconds": 5944
    },
    {
     "name": "Tsconfig",
@@ -2112,6 +2109,10 @@
     "seconds": 4264
    },
    {
+    "name": "INI",
+    "seconds": 4255
+   },
+   {
     "name": "Batchfile",
     "seconds": 4056
    },
@@ -2120,12 +2121,12 @@
     "seconds": 971
    },
    {
-    "name": "Docker",
-    "seconds": 964
-   },
-   {
     "name": "Tex",
     "seconds": 961
+   },
+   {
+    "name": "Docker",
+    "seconds": 916
    },
    {
     "name": "Makefile",
@@ -2171,28 +2172,6 @@
   "source": "Wakapi",
   "week": {
    "days": [
-    {
-     "date": "2026-11-23",
-     "seconds": 35983,
-     "projects": [
-      {
-       "name": "om••••••••",
-       "seconds": 26505
-      },
-      {
-       "name": "go••••••••",
-       "seconds": 7294
-      },
-      {
-       "name": "cl••••••••",
-       "seconds": 2116
-      },
-      {
-       "name": "ki••••••••",
-       "seconds": 68
-      }
-     ]
-    },
     {
      "date": "2026-11-24",
      "seconds": 41564,
@@ -2332,78 +2311,99 @@
        "seconds": 759
       }
      ]
+    },
+    {
+     "date": "2026-11-30",
+     "seconds": 0,
+     "projects": []
     }
    ],
    "source": "Wakapi"
   },
   "rank": {
-   "rank": 20,
+   "rank": 18,
    "of": 100,
-   "seconds": 87217,
-   "dailyAverage": 10902,
+   "seconds": 90359,
+   "dailyAverage": 11294,
    "languages": [
     {
      "name": "Bash",
-     "seconds": 52397
-    },
-    {
-     "name": "Javascript",
-     "seconds": 18989
+     "seconds": 49787
     },
     {
      "name": "Python",
-     "seconds": 13199
+     "seconds": 28194
     },
     {
      "name": "Typescript",
-     "seconds": 6378
+     "seconds": 20182
     },
     {
-     "name": "Text",
-     "seconds": 6120
+     "name": "Javascript",
+     "seconds": 16097
     },
     {
      "name": "Markdown",
-     "seconds": 5408
+     "seconds": 7223
+    },
+    {
+     "name": "SQL",
+     "seconds": 7020
+    },
+    {
+     "name": "Text",
+     "seconds": 6172
     },
     {
      "name": "Json",
-     "seconds": 4422
+     "seconds": 5537
     },
     {
-     "name": "Objective-c",
-     "seconds": 2764
+     "name": "Unknown",
+     "seconds": 3700
+    },
+    {
+     "name": "Tex",
+     "seconds": 961
     },
     {
      "name": "TSX",
      "seconds": 705
     },
     {
+     "name": "TOML",
+     "seconds": 682
+    },
+    {
      "name": "Html",
      "seconds": 617
     },
     {
-     "name": "Unknown",
-     "seconds": 167
+     "name": "YAML",
+     "seconds": 88
     },
     {
-     "name": "YAML",
-     "seconds": 20
+     "name": "Objective-c",
+     "seconds": 82
     },
     {
      "name": "INI",
      "seconds": 4
+    },
+    {
+     "name": "Go",
+     "seconds": 0
     }
    ],
    "range": {
-    "start": "2026-11-22T04:38:33Z",
-    "end": "2026-11-29T04:38:33Z"
+    "start": "2026-11-23T05:09:05Z",
+    "end": "2026-11-30T05:09:05Z"
    },
    "source": "wakapi.dev"
   }
  },
  "stargazers": {
-  "total": 199,
+  "total": 200,
   "located": [
    {
     "lat": 20,
