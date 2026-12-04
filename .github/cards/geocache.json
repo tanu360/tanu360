@@ -416,5 +416,11 @@
   "lon": -75.1635262,
   "cc": "US",
   "country": "United States"
+ },
+ "naogaon, rajshahi": {
+  "lat": 24.8073229,
+  "lon": 88.9445447,
+  "cc": "BD",
+  "country": "Bangladesh"
  }
 }
