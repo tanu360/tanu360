@@ -1,10 +1,10 @@
 {
  "login": "tanu360",
- "generatedAt": "2026-12-08T09:01:42.875Z",
+ "generatedAt": "2026-12-09T08:35:48.163Z",
  "createdAt": "2017-10-23T22:54:19Z",
  "stats": {
-  "stars": 226,
-  "commits": 4314,
+  "stars": 228,
+  "commits": 4337,
   "prs": 15,
   "issues": 21,
   "reviews": 1,
@@ -12,77 +12,77 @@
   "followers": 96,
   "publicRepos": 19,
   "grade": "B+",
-  "percentile": 37.67914684084373
+  "percentile": 37.635696756464434
  },
  "repoLanguages": [
   {
    "name": "TypeScript",
-   "share": 0.5434302680085422
+   "share": 0.5425347408647906
   },
   {
    "name": "JavaScript",
-   "share": 0.20816224978994644
+   "share": 0.20939078685618961
   },
   {
    "name": "Go",
-   "share": 0.1479400729353612
+   "share": 0.14769290658804962
   },
   {
    "name": "Python",
-   "share": 0.03867786467909789
+   "share": 0.038692966951862535
   },
   {
    "name": "CSS",
-   "share": 0.03448551928291127
+   "share": 0.03444727715506095
   },
   {
    "name": "HTML",
-   "share": 0.013759114755702462
+   "share": 0.013727516935572436
   },
   {
    "name": "MDX",
-   "share": 0.005689160530350468
+   "share": 0.005676095367778556
   },
   {
    "name": "Shell",
-   "share": 0.003559205428353582
+   "share": 0.0035510317097003294
   },
   {
    "name": "Swift",
-   "share": 0.002456065644201753
+   "share": 0.0024504252871125833
   },
   {
    "name": "PLpgSQL",
-   "share": 0.0009240421152157882
+   "share": 0.0009219200516188511
   },
   {
    "name": "Smali",
-   "share": 0.00043903544208757195
+   "share": 0.00043802719677701955
   },
   {
    "name": "Dockerfile",
-   "share": 0.0001954286601698294
+   "share": 0.00019497985806577405
   },
   {
    "name": "Java",
-   "share": 0.00016538099438624722
+   "share": 0.00016500119677525808
   },
   {
    "name": "Rust",
-   "share": 0.00011591269037870007
+   "share": 0.00011564649677493965
   },
   {
    "name": "Procfile",
-   "share": 6.7904329454423e-7
+   "share": 6.774838709721128e-7
   }
  ],
  "repos": [
   {
-   "name": "Instagram-SSL-Pinning-Bypass",
-   "stars": 51
+   "name": "kiro-reverse-api",
+   "stars": 53
   },
   {
-   "name": "kiro-reverse-api",
+   "name": "Instagram-SSL-Pinning-Bypass",
    "stars": 51
   },
   {
@@ -131,11 +131,11 @@
   }
  ],
  "contributions": {
-  "allTime": 33035,
-  "lastYear": 4366,
+  "allTime": 33058,
+  "lastYear": 4389,
   "since": "2017-10-24",
   "current": {
-   "days": 4,
+   "days": 5,
    "start": "2026-12-05"
   },
   "longest": {
@@ -1701,7 +1701,7 @@
    },
    {
     "date": "2026-10-14",
-    "count": 157,
+    "count": 159,
     "level": "THIRD_QUARTILE"
    },
    {
@@ -1971,22 +1971,27 @@
    },
    {
     "date": "2026-12-07",
-    "count": 80,
+    "count": 81,
     "level": "SECOND_QUARTILE"
    },
    {
     "date": "2026-12-08",
-    "count": 1,
+    "count": 17,
+    "level": "FIRST_QUARTILE"
+   },
+   {
+    "date": "2026-12-09",
+    "count": 4,
     "level": "FIRST_QUARTILE"
    }
   ]
  },
  "coding": {
-  "seconds": 6830419,
+  "seconds": 6841311,
   "source": "Wakapi"
  },
  "wakapi": {
-  "totalSeconds": 6830419,
+  "totalSeconds": 6841311,
   "since": "2025-12-07T17:54:13+04:00",
   "languages": [
    {
@@ -1999,19 +2004,19 @@
    },
    {
     "name": "Python",
-    "seconds": 778398
+    "seconds": 779758
    },
    {
     "name": "Unknown",
-    "seconds": 719195
+    "seconds": 719228
    },
    {
     "name": "Typescript",
-    "seconds": 485736
+    "seconds": 486760
    },
    {
     "name": "Bash",
-    "seconds": 422328
+    "seconds": 429123
    },
    {
     "name": "CSS",
@@ -2023,7 +2028,7 @@
    },
    {
     "name": "Markdown",
-    "seconds": 290839
+    "seconds": 291309
    },
    {
     "name": "Html",
@@ -2035,7 +2040,7 @@
    },
    {
     "name": "Objective-c",
-    "seconds": 217409
+    "seconds": 218615
    },
    {
     "name": "JSX",
@@ -2047,7 +2052,7 @@
    },
    {
     "name": "Text",
-    "seconds": 99385
+    "seconds": 99387
    },
    {
     "name": "YAML",
@@ -2174,11 +2179,6 @@
   "week": {
    "days": [
     {
-     "date": "2026-12-02",
-     "seconds": 0,
-     "projects": []
-    },
-    {
      "date": "2026-12-03",
      "seconds": 0,
      "projects": []
@@ -2256,6 +2256,24 @@
     },
     {
      "date": "2026-12-08",
+     "seconds": 10892,
+     "projects": [
+      {
+       "name": "om••••••••",
+       "seconds": 6704
+      },
+      {
+       "name": "cl••••••••",
+       "seconds": 2353
+      },
+      {
+       "name": "li••••••••",
+       "seconds": 1835
+      }
+     ]
+    },
+    {
+     "date": "2026-12-09",
      "seconds": 0,
      "projects": []
     }
@@ -2263,26 +2281,26 @@
    "source": "Wakapi"
   },
   "rank": {
-   "rank": 61,
+   "rank": 53,
    "of": 100,
-   "seconds": 29200,
-   "dailyAverage": 3650,
+   "seconds": 34995,
+   "dailyAverage": 4374,
    "languages": [
     {
      "name": "Python",
-     "seconds": 24099
+     "seconds": 25459
     },
     {
      "name": "Bash",
-     "seconds": 12531
+     "seconds": 19326
     },
     {
      "name": "Typescript",
-     "seconds": 7861
+     "seconds": 8885
     },
     {
      "name": "Objective-c",
-     "seconds": 6145
+     "seconds": 7351
     },
     {
      "name": "Javascript",
@@ -2290,11 +2308,11 @@
     },
     {
      "name": "Unknown",
-     "seconds": 2721
+     "seconds": 2754
     },
     {
      "name": "Markdown",
-     "seconds": 1132
+     "seconds": 1602
     },
     {
      "name": "Swift",
@@ -2306,133 +2324,19 @@
     },
     {
      "name": "Text",
-     "seconds": 53
+     "seconds": 55
     }
    ],
    "range": {
-    "start": "2026-12-01T09:01:35Z",
-    "end": "2026-12-08T09:01:35Z"
+    "start": "2026-12-02T08:35:40Z",
+    "end": "2026-12-09T08:35:40Z"
    },
    "source": "wakapi.dev"
   }
  },
  "stargazers": {
-  "total": 207,
+  "total": 209,
   "located": [
-   {
-    "lat": 20,
-    "lon": 78,
-    "cc": "IN",
-    "country": "India"
-   },
-   {
-    "lat": 30.2489634,
-    "lon": 120.2052342,
-    "cc": "CN",
-    "country": "China"
-   },
-   {
-    "lat": -2.4833826,
-    "lon": 117.8902853,
-    "cc": "ID",
-    "country": "Indonesia"
-   },
-   {
-    "lat": -34.6095579,
-    "lon": -58.3887904,
-    "cc": "AR",
-    "country": "Argentina"
-   },
-   {
-    "lat": 15.9266657,
-    "lon": 107.9650855,
-    "cc": "VN",
-    "country": "Vietnam"
-   },
-   {
-    "lat": 9.6000359,
-    "lon": 7.9999721,
-    "cc": "NG",
-    "country": "Nigeria"
-   },
-   {
-    "lat": 30.05518,
-    "lon": 107.8748712,
-    "cc": "CN",
-    "country": "China"
-   },
-   {
-    "lat": 22.5445741,
-    "lon": 114.0545429,
-    "cc": "CN",
-    "country": "China"
-   },
-   {
-    "lat": -2.4833826,
-    "lon": 117.8902853,
-    "cc": "ID",
-    "country": "Indonesia"
-   },
-   {
-    "lat": 59.437242,
-    "lon": 24.7572693,
-    "cc": "EE",
-    "country": "Estonia"
-   },
-   {
-    "lat": -19.5687682,
-    "lon": -40.1721991,
-    "cc": "BR",
-    "country": "Brazil"
-   },
-   {
-    "lat": 54.7023545,
-    "lon": -3.2765753,
-    "cc": "GB",
-    "country": "United Kingdom"
-   },
-   {
-    "lat": 28.0000272,
-    "lon": 2.9999825,
-    "cc": "DZ",
-    "country": "Algeria"
-   },
-   {
-    "lat": -10.3333333,
-    "lon": -53.2,
-    "cc": "BR",
-    "country": "Brazil"
-   },
-   {
-    "lat": 10.7737261,
-    "lon": 106.7166008,
-    "cc": "VN",
-    "country": "Vietnam"
-   },
-   {
-    "lat": 25.0375198,
-    "lon": 121.5636796,
-    "cc": "TW",
-    "country": "Taiwan"
-   },
-   {
-    "lat": 50.6281758,
-    "lon": -4.2403337,
-    "cc": "GB",
-    "country": "United Kingdom"
-   },
-   {
-    "lat": 53.4198891,
-    "lon": -7.9332454,
-    "cc": "IE",
-    "country": "Ireland"
-   },
-   {
-    "lat": 41.006381,
-    "lon": 28.9758715,
-    "cc": "TR",
-    "country": "Turkey"
-   },
    {
     "lat": 34.5412252,
     "lon": 108.9237067,
@@ -2558,6 +2462,120 @@
     "lon": 88.9445447,
     "cc": "BD",
     "country": "Bangladesh"
+   },
+   {
+    "lat": 20,
+    "lon": 78,
+    "cc": "IN",
+    "country": "India"
+   },
+   {
+    "lat": 30.2489634,
+    "lon": 120.2052342,
+    "cc": "CN",
+    "country": "China"
+   },
+   {
+    "lat": -2.4833826,
+    "lon": 117.8902853,
+    "cc": "ID",
+    "country": "Indonesia"
+   },
+   {
+    "lat": -34.6095579,
+    "lon": -58.3887904,
+    "cc": "AR",
+    "country": "Argentina"
+   },
+   {
+    "lat": 15.9266657,
+    "lon": 107.9650855,
+    "cc": "VN",
+    "country": "Vietnam"
+   },
+   {
+    "lat": 9.6000359,
+    "lon": 7.9999721,
+    "cc": "NG",
+    "country": "Nigeria"
+   },
+   {
+    "lat": 30.05518,
+    "lon": 107.8748712,
+    "cc": "CN",
+    "country": "China"
+   },
+   {
+    "lat": 22.5445741,
+    "lon": 114.0545429,
+    "cc": "CN",
+    "country": "China"
+   },
+   {
+    "lat": -2.4833826,
+    "lon": 117.8902853,
+    "cc": "ID",
+    "country": "Indonesia"
+   },
+   {
+    "lat": 59.437242,
+    "lon": 24.7572693,
+    "cc": "EE",
+    "country": "Estonia"
+   },
+   {
+    "lat": -19.5687682,
+    "lon": -40.1721991,
+    "cc": "BR",
+    "country": "Brazil"
+   },
+   {
+    "lat": 54.7023545,
+    "lon": -3.2765753,
+    "cc": "GB",
+    "country": "United Kingdom"
+   },
+   {
+    "lat": 28.0000272,
+    "lon": 2.9999825,
+    "cc": "DZ",
+    "country": "Algeria"
+   },
+   {
+    "lat": -10.3333333,
+    "lon": -53.2,
+    "cc": "BR",
+    "country": "Brazil"
+   },
+   {
+    "lat": 10.7737261,
+    "lon": 106.7166008,
+    "cc": "VN",
+    "country": "Vietnam"
+   },
+   {
+    "lat": 25.0375198,
+    "lon": 121.5636796,
+    "cc": "TW",
+    "country": "Taiwan"
+   },
+   {
+    "lat": 50.6281758,
+    "lon": -4.2403337,
+    "cc": "GB",
+    "country": "United Kingdom"
+   },
+   {
+    "lat": 53.4198891,
+    "lon": -7.9332454,
+    "cc": "IE",
+    "country": "Ireland"
+   },
+   {
+    "lat": 41.006381,
+    "lon": 28.9758715,
+    "cc": "TR",
+    "country": "Turkey"
    },
    {
     "lat": 22.3511148,
