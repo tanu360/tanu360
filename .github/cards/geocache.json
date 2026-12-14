@@ -422,5 +422,11 @@
   "lon": 88.9445447,
   "cc": "BD",
   "country": "Bangladesh"
+ },
+ "dominican republic": {
+  "lat": 19.0974031,
+  "lon": -70.3028026,
+  "cc": "DO",
+  "country": "Dominican Republic"
  }
 }
