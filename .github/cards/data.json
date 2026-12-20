@@ -1,9 +1,9 @@
 {
  "login": "tanu360",
- "generatedAt": "2026-12-19T03:07:06.221Z",
+ "generatedAt": "2026-12-20T02:51:18.194Z",
  "createdAt": "2017-10-23T22:54:19Z",
  "stats": {
-  "stars": 233,
+  "stars": 234,
   "commits": 4798,
   "prs": 15,
   "issues": 21,
@@ -12,7 +12,7 @@
   "followers": 96,
   "publicRepos": 18,
   "grade": "B+",
-  "percentile": 37.52970235170429
+  "percentile": 37.508965444987176
  },
  "repoLanguages": [
   {
@@ -102,11 +102,11 @@
    "stars": 12
   },
   {
-   "name": "claude-code-dashboard",
-   "stars": 7
+   "name": "maildotcom-sdk",
+   "stars": 8
   },
   {
-   "name": "maildotcom-sdk",
+   "name": "claude-code-dashboard",
    "stars": 7
   },
   {
@@ -132,11 +132,11 @@
  ],
  "contributions": {
   "allTime": 33516,
-  "lastYear": 4715,
+  "lastYear": 4679,
   "since": "2017-10-24",
   "current": {
-   "days": 5,
-   "start": "2026-12-14"
+   "days": 0,
+   "start": null
   },
   "longest": {
    "days": 427,
@@ -144,41 +144,6 @@
    "end": "2019-07-31"
   },
   "calendar": [
-   {
-    "date": "2025-12-14",
-    "count": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-15",
-    "count": 26,
-    "level": "SECOND_QUARTILE"
-   },
-   {
-    "date": "2025-12-16",
-    "count": 4,
-    "level": "FIRST_QUARTILE"
-   },
-   {
-    "date": "2025-12-17",
-    "count": 18,
-    "level": "SECOND_QUARTILE"
-   },
-   {
-    "date": "2025-12-18",
-    "count": 44,
-    "level": "THIRD_QUARTILE"
-   },
-   {
-    "date": "2025-12-19",
-    "count": 44,
-    "level": "THIRD_QUARTILE"
-   },
-   {
-    "date": "2025-12-20",
-    "count": 36,
-    "level": "THIRD_QUARTILE"
-   },
    {
     "date": "2025-12-21",
     "count": 19,
@@ -1998,6 +1963,11 @@
     "date": "2026-12-19",
     "count": 0,
     "level": "NONE"
+   },
+   {
+    "date": "2026-12-20",
+    "count": 0,
+    "level": "NONE"
    }
   ]
  },
@@ -2194,11 +2164,6 @@
   "week": {
    "days": [
     {
-     "date": "2026-12-13",
-     "seconds": 0,
-     "projects": []
-    },
-    {
      "date": "2026-12-14",
      "seconds": 1553,
      "projects": [
@@ -2237,31 +2202,24 @@
      "date": "2026-12-19",
      "seconds": 0,
      "projects": []
+    },
+    {
+     "date": "2026-12-20",
+     "seconds": 0,
+     "projects": []
     }
    ],
    "source": "Wakapi"
   },
   "rank": {
-   "rank": 112,
+   "rank": 125,
    "of": 101,
-   "seconds": 5718,
-   "dailyAverage": 714,
+   "seconds": 2656,
+   "dailyAverage": 332,
    "languages": [
     {
      "name": "Javascript",
      "seconds": 3723
-    },
-    {
-     "name": "Python",
-     "seconds": 3704
-    },
-    {
-     "name": "Typescript",
-     "seconds": 2995
-    },
-    {
-     "name": "Markdown",
-     "seconds": 528
     },
     {
      "name": "JSX",
@@ -2273,18 +2231,18 @@
     },
     {
      "name": "Bash",
-     "seconds": 40
+     "seconds": 0
     }
    ],
    "range": {
-    "start": "2026-12-12T03:06:59Z",
-    "end": "2026-12-19T03:06:59Z"
+    "start": "2026-12-13T02:51:10Z",
+    "end": "2026-12-20T02:51:10Z"
    },
    "source": "wakapi.dev"
   }
  },
  "stargazers": {
-  "total": 214,
+  "total": 215,
   "located": [
    {
     "lat": 34.5412252,
@@ -2755,6 +2713,18 @@
     "country": "Germany"
    },
    {
+    "lat": 34.5412252,
+    "lon": 108.9237067,
+    "cc": "CN",
+    "country": "China"
+   },
+   {
+    "lat": 53.5501721,
+    "lon": 10.0013165,
+    "cc": "DE",
+    "country": "Germany"
+   },
+   {
     "lat": 15.8309251,
     "lon": 78.0425373,
     "cc": "IN",
@@ -2777,12 +2747,6 @@
     "lon": 4.8924534,
     "cc": "NL",
     "country": "Netherlands"
-   },
-   {
-    "lat": 34.5412252,
-    "lon": 108.9237067,
-    "cc": "CN",
-    "country": "China"
    },
    {
     "lat": 64.6863136,

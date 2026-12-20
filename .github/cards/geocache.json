@@ -428,5 +428,11 @@
   "lon": -70.3028026,
   "cc": "DO",
   "country": "Dominican Republic"
+ },
+ "hamburg, germany": {
+  "lat": 53.5501721,
+  "lon": 10.0013165,
+  "cc": "DE",
+  "country": "Germany"
  }
 }
