@@ -434,5 +434,11 @@
   "lon": 10.0013165,
   "cc": "DE",
   "country": "Germany"
+ },
+ "naogaon, rajshahi, bangladesh": {
+  "lat": 24.8073229,
+  "lon": 88.9445447,
+  "cc": "BD",
+  "country": "Bangladesh"
  }
 }
