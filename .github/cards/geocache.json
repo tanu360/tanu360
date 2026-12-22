@@ -440,5 +440,11 @@
   "lon": 88.9445447,
   "cc": "BD",
   "country": "Bangladesh"
+ },
+ "/tmp": {
+  "lat": 61.4141119,
+  "lon": 23.6044558,
+  "cc": "FI",
+  "country": "Finland"
  }
 }
