@@ -1,85 +1,85 @@
 {
  "login": "tanu360",
- "generatedAt": "2026-12-24T04:08:21.986Z",
+ "generatedAt": "2026-12-25T03:52:53.163Z",
  "createdAt": "2017-10-23T22:54:19Z",
  "stats": {
-  "stars": 237,
-  "commits": 4818,
-  "prs": 15,
+  "stars": 238,
+  "commits": 4938,
+  "prs": 16,
   "issues": 21,
   "reviews": 1,
   "contributedTo": 8,
   "followers": 96,
   "publicRepos": 18,
   "grade": "A-",
-  "percentile": 37.44762027209574
+  "percentile": 37.14788595973153
  },
  "repoLanguages": [
   {
    "name": "TypeScript",
-   "share": 0.5969096555023674
+   "share": 0.5814068896141548
   },
   {
    "name": "JavaScript",
-   "share": 0.16627497146304238
+   "share": 0.16860914539292587
   },
   {
    "name": "Go",
-   "share": 0.14272691106609914
+   "share": 0.1554303626243965
   },
   {
    "name": "Python",
-   "share": 0.041148115260706886
+   "share": 0.04168881122831976
   },
   {
    "name": "CSS",
-   "share": 0.030810066070532438
+   "share": 0.030418416667657704
   },
   {
    "name": "HTML",
-   "share": 0.009125358499593072
+   "share": 0.009249110678906223
   },
   {
    "name": "MDX",
-   "share": 0.005446203609567616
+   "share": 0.005520061482186779
   },
   {
    "name": "Shell",
-   "share": 0.0034046735606062576
+   "share": 0.0034590812808990962
   },
   {
    "name": "Swift",
-   "share": 0.0023511787908650533
+   "share": 0.0023830639490577295
   },
   {
    "name": "PLpgSQL",
-   "share": 0.0008845806822348014
+   "share": 0.0008965767903558961
   },
   {
    "name": "Smali",
-   "share": 0.00042028633164235065
+   "share": 0.00042598598163183765
   },
   {
    "name": "Dockerfile",
-   "share": 0.00022806814547477957
+   "share": 0.00023890266327384474
   },
   {
    "name": "Java",
-   "share": 0.00015831836063953986
+   "share": 0.0001604653713192082
   },
   {
    "name": "Rust",
-   "share": 0.00011096261203518562
+   "share": 0.00011246741483961748
   },
   {
    "name": "Procfile",
-   "share": 6.500445930590838e-7
+   "share": 6.588600752174427e-7
   }
  ],
  "repos": [
   {
    "name": "kiro-reverse-api",
-   "stars": 60
+   "stars": 61
   },
   {
    "name": "Instagram-SSL-Pinning-Bypass",
@@ -131,11 +131,11 @@
   }
  ],
  "contributions": {
-  "allTime": 33707,
-  "lastYear": 4848,
+  "allTime": 33828,
+  "lastYear": 4969,
   "since": "2017-10-24",
   "current": {
-   "days": 4,
+   "days": 6,
    "start": "2026-12-20"
   },
   "longest": {
@@ -1901,7 +1901,7 @@
    },
    {
     "date": "2026-12-07",
-    "count": 102,
+    "count": 103,
     "level": "THIRD_QUARTILE"
    },
    {
@@ -1981,35 +1981,40 @@
    },
    {
     "date": "2026-12-23",
-    "count": 95,
-    "level": "THIRD_QUARTILE"
+    "count": 167,
+    "level": "FOURTH_QUARTILE"
    },
    {
     "date": "2026-12-24",
-    "count": 0,
-    "level": "NONE"
+    "count": 47,
+    "level": "SECOND_QUARTILE"
+   },
+   {
+    "date": "2026-12-25",
+    "count": 1,
+    "level": "FIRST_QUARTILE"
    }
   ]
  },
  "coding": {
-  "seconds": 6692145,
+  "seconds": 6764550,
   "source": "Wakapi"
  },
  "wakapi": {
-  "totalSeconds": 6692145,
+  "totalSeconds": 6764550,
   "since": "2025-12-20T03:00:19+04:00",
   "languages": [
    {
     "name": "Javascript",
-    "seconds": 1026404
+    "seconds": 1029845
    },
    {
     "name": "Python",
-    "seconds": 773509
+    "seconds": 774092
    },
    {
     "name": "Unknown",
-    "seconds": 712960
+    "seconds": 763347
    },
    {
     "name": "TSX",
@@ -2017,11 +2022,11 @@
    },
    {
     "name": "Typescript",
-    "seconds": 456678
+    "seconds": 456835
    },
    {
     "name": "Bash",
-    "seconds": 428538
+    "seconds": 443872
    },
    {
     "name": "CSS",
@@ -2045,7 +2050,7 @@
    },
    {
     "name": "Objective-c",
-    "seconds": 217407
+    "seconds": 219944
    },
    {
     "name": "JSX",
@@ -2184,52 +2189,149 @@
   "week": {
    "days": [
     {
-     "date": "2026-12-17",
-     "seconds": 0,
-     "projects": []
-    },
-    {
-     "date": "2026-12-18",
-     "seconds": 2508,
-     "projects": [
-      {
-       "name": "op••••••••",
-       "seconds": 2508
-      }
-     ]
-    },
-    {
      "date": "2026-12-19",
      "seconds": 0,
      "projects": []
     },
     {
      "date": "2026-12-20",
-     "seconds": 0,
-     "projects": []
+     "seconds": 26806,
+     "projects": [
+      {
+       "name": "ki••••••••",
+       "seconds": 24305
+      },
+      {
+       "name": "fa••••••••",
+       "seconds": 1905
+      },
+      {
+       "name": "fa••••••••",
+       "seconds": 583
+      },
+      {
+       "name": "in••••••••",
+       "seconds": 13
+      }
+     ]
     },
     {
      "date": "2026-12-21",
-     "seconds": 0,
-     "projects": []
+     "seconds": 6384,
+     "projects": [
+      {
+       "name": "a•••",
+       "seconds": 3370
+      },
+      {
+       "name": "om••••••••",
+       "seconds": 1705
+      },
+      {
+       "name": "st•••",
+       "seconds": 1309
+      },
+      {
+       "name": "ki••••••••",
+       "seconds": 0
+      }
+     ]
     },
     {
      "date": "2026-12-22",
-     "seconds": 0,
-     "projects": []
+     "seconds": 1289,
+     "projects": [
+      {
+       "name": "om••••••••",
+       "seconds": 730
+      },
+      {
+       "name": "st•••",
+       "seconds": 496
+      },
+      {
+       "name": "ki••••••••",
+       "seconds": 63
+      }
+     ]
     },
     {
      "date": "2026-12-23",
-     "seconds": 0,
-     "projects": []
+     "seconds": 162,
+     "projects": [
+      {
+       "name": "st•••",
+       "seconds": 162
+      }
+     ]
+    },
+    {
+     "date": "2026-12-24",
+     "seconds": 6823,
+     "projects": [
+      {
+       "name": "st•••",
+       "seconds": 3265
+      },
+      {
+       "name": "pd••••••••",
+       "seconds": 3091
+      },
+      {
+       "name": "ki••••••••",
+       "seconds": 467
+      }
+     ]
+    },
+    {
+     "date": "2026-12-25",
+     "seconds": 611,
+     "projects": [
+      {
+       "name": "pd••••••••",
+       "seconds": 611
+      }
+     ]
     }
    ],
    "source": "Wakapi"
   },
-  "rank": null
+  "rank": {
+   "rank": 60,
+   "of": 100,
+   "seconds": 31564,
+   "dailyAverage": 3945,
+   "languages": [
+    {
+     "name": "Unknown",
+     "seconds": 27233
+    },
+    {
+     "name": "Bash",
+     "seconds": 14190
+    },
+    {
+     "name": "Javascript",
+     "seconds": 4371
+    },
+    {
+     "name": "Python",
+     "seconds": 583
+    },
+    {
+     "name": "Objective-c",
+     "seconds": 0
+    }
+   ],
+   "range": {
+    "start": "2026-12-18T03:52:46Z",
+    "end": "2026-12-25T03:52:46Z"
+   },
+   "source": "wakapi.dev"
+  }
  },
  "stargazers": {
-  "total": 218,
+  "total": 219,
   "located": [
    {
     "lat": 34.5412252,
