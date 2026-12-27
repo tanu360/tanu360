@@ -1,9 +1,9 @@
 {
  "login": "tanu360",
- "generatedAt": "2026-12-26T03:50:42.639Z",
+ "generatedAt": "2026-12-27T03:27:19.566Z",
  "createdAt": "2017-10-23T22:54:19Z",
  "stats": {
-  "stars": 238,
+  "stars": 239,
   "commits": 4945,
   "prs": 16,
   "issues": 21,
@@ -12,7 +12,7 @@
   "followers": 96,
   "publicRepos": 18,
   "grade": "A-",
-  "percentile": 37.14788559692077
+  "percentile": 37.12786124731164
  },
  "repoLanguages": [
   {
@@ -79,7 +79,7 @@
  "repos": [
   {
    "name": "kiro-reverse-api",
-   "stars": 61
+   "stars": 62
   },
   {
    "name": "Instagram-SSL-Pinning-Bypass",
@@ -135,8 +135,8 @@
   "lastYear": 4976,
   "since": "2017-10-24",
   "current": {
-   "days": 6,
-   "start": "2026-12-20"
+   "days": 0,
+   "start": null
   },
   "longest": {
    "days": 427,
@@ -144,41 +144,6 @@
    "end": "2019-07-31"
   },
   "calendar": [
-   {
-    "date": "2025-12-21",
-    "count": 19,
-    "level": "SECOND_QUARTILE"
-   },
-   {
-    "date": "2025-12-22",
-    "count": 2,
-    "level": "FIRST_QUARTILE"
-   },
-   {
-    "date": "2025-12-23",
-    "count": 1,
-    "level": "FIRST_QUARTILE"
-   },
-   {
-    "date": "2025-12-24",
-    "count": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-25",
-    "count": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-26",
-    "count": 0,
-    "level": "NONE"
-   },
-   {
-    "date": "2025-12-27",
-    "count": 0,
-    "level": "NONE"
-   },
    {
     "date": "2025-12-28",
     "count": 2,
@@ -1998,6 +1963,11 @@
     "date": "2026-12-26",
     "count": 0,
     "level": "NONE"
+   },
+   {
+    "date": "2026-12-27",
+    "count": 0,
+    "level": "NONE"
    }
   ]
  },
@@ -2194,28 +2164,6 @@
   "week": {
    "days": [
     {
-     "date": "2026-12-20",
-     "seconds": 26806,
-     "projects": [
-      {
-       "name": "ki••••••••",
-       "seconds": 24305
-      },
-      {
-       "name": "fa••••••••",
-       "seconds": 1905
-      },
-      {
-       "name": "fa••••••••",
-       "seconds": 583
-      },
-      {
-       "name": "in••••••••",
-       "seconds": 13
-      }
-     ]
-    },
-    {
      "date": "2026-12-21",
      "seconds": 6384,
      "projects": [
@@ -2297,12 +2245,17 @@
      "date": "2026-12-26",
      "seconds": 0,
      "projects": []
+    },
+    {
+     "date": "2026-12-27",
+     "seconds": 0,
+     "projects": []
     }
    ],
    "source": "Wakapi"
   },
   "rank": {
-   "rank": 73,
+   "rank": 71,
    "of": 100,
    "seconds": 23720,
    "dailyAverage": 2965,
@@ -2317,7 +2270,7 @@
     },
     {
      "name": "Objective-c",
-     "seconds": 2537
+     "seconds": 2944
     },
     {
      "name": "Javascript",
@@ -2329,14 +2282,14 @@
     }
    ],
    "range": {
-    "start": "2026-12-19T03:50:37Z",
-    "end": "2026-12-26T03:50:37Z"
+    "start": "2026-12-20T03:27:13Z",
+    "end": "2026-12-27T03:27:13Z"
    },
    "source": "wakapi.dev"
   }
  },
  "stargazers": {
-  "total": 219,
+  "total": 220,
   "located": [
    {
     "lat": 34.5412252,
